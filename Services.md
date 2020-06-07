@@ -13,5 +13,5 @@
 | **PLACEHOLDER** | **true**    | `3005`   | `8080`   |       |                                              |       |          |
 | player        | **true**    | `3006`   | `8080`   | shipyardsuite/player        |                                                         | `/player/api`        | Player managemnt service.                   |
 | project       | **true**    | `3007`   | `8080`   | shipyardsuite/project       |                                                         | `/project/api`       | Project managemnt service.                  |
-| status        | **true**    | `3008`   | `8080`   | shipyardsuite/status        | `/status`                                               | `/status/api`        | Status overview of all services.            |
+| **PLACEHOLDER**        | **true**    | `3008`   | `8080`   |                                                 |        |           |
 | user          | **true**    | `3009`   | `8080`   | shipyardsuite/user          |                                                         | `/user/api`          | User management service.                    |
